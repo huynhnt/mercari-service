@@ -1,5 +1,7 @@
 # Mercari API Service
 
+*[Tiếng Việt](README.vi.md)*
+
 This is a lightweight FastAPI service that acts as a wrapper around the `mercapi` library. It provides a simple HTTP interface to interact with Mercari Japan, allowing you to check the status of specific items and search for items by keywords.
 
 ## Features
