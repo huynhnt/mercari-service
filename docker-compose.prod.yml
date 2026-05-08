@@ -1,0 +1,14 @@
+services:
+  api:
+    image: tienhuynh/mercapi-service:latest
+    container_name: mercari-service
+    ports:
+      - "8080:8080"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: always
+
+networks:
+  default:
+    external: true
+    name: shared-network
